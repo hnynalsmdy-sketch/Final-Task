@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="بحث عن JavaScript ودورها في إضافة التفاعل إلى صفحات الويب">
+<title>JavaScript والتفاعل - حنين محمد عبد الحليم</title>
+<style>
+:root{--pink:#f8dce9;--soft:#fff7fb;--fuchsia:#bd347d;--purple:#633b78;--red:#b94b65;--text:#392d3a;--border:#efd0df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;line-height:1.9;color:var(--text);background:linear-gradient(180deg,#fff8fb,#fdf2f7 55%,#fffafa);transition:background .3s}
+.site-header{color:white;padding:42px 18px 34px;background:linear-gradient(130deg,#633b78,#a83d83 58%,#c65a70);border-radius:0 0 34px 34px;box-shadow:0 10px 28px #5b2d5317}
+.header-content{max-width:980px;margin:auto;text-align:center}.eyebrow{margin:0;color:#ffe3ef}
+h1{margin:0;font-size:clamp(2rem,5vw,3.1rem);line-height:1.4}.subtitle{color:#fff0f6;font-size:1.08rem}
+.student-info{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:6px 24px;padding:10px 20px;border:1px solid #ffffff55;border-radius:16px;background:#ffffff1f}
+.student-info p{margin:0}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+nav a{color:white;text-decoration:none;padding:7px 16px;border-radius:30px;border:1px solid #ffffff80}nav a:hover{background:white;color:var(--purple)}
+main{width:min(92%,940px);margin:28px auto 42px}
+.welcome-panel,.content-card{background:white;border:1px solid var(--border);border-radius:22px;padding:clamp(19px,4vw,30px);margin-bottom:22px;box-shadow:0 10px 28px #5b2d5317}
+.welcome-panel{text-align:center;background:linear-gradient(135deg,#fff,#fff1f7)}
+h2{color:var(--purple);margin:0 0 14px;font-size:1.55rem}.content-card h2{padding:8px 14px;border-right:5px solid var(--fuchsia);background:#fff1f7;border-radius:9px}
+h3{color:var(--red);margin:22px 0 8px;font-size:1.16rem}p{margin:8px 0 14px}strong{color:var(--fuchsia)}
+.button-group{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 6px}
+button{border:0;border-radius:28px;padding:11px 22px;cursor:pointer;color:white;background:var(--fuchsia);font:inherit;font-weight:bold;transition:.2s}
+button:hover{transform:translateY(-2px);opacity:.92}.secondary-button{background:var(--purple)}.welcome-message{color:var(--purple);font-weight:bold;min-height:1.8em}
+.illustration{max-width:430px;margin:18px auto 8px;padding:12px;border-radius:18px;background:#fff7fb;border:1px solid var(--border)}
+.illustration svg{display:block;width:100%;height:auto}
+.table-wrapper{width:100%;overflow-x:auto;margin:18px 0;border-radius:12px}
+table{width:100%;min-width:500px;border-collapse:collapse;background:white}
+th,td{border:1px solid #e8c6d8;padding:11px 13px;text-align:center}th{color:white;background:#874a83}tbody tr:nth-child(even){background:#fff3f8}
+li{margin-bottom:7px}.references-list a{color:var(--fuchsia);text-decoration:none;overflow-wrap:anywhere}.references-list a:hover{text-decoration:underline}
+footer{text-align:center;color:white;background:#493052;padding:22px 15px;border-radius:28px 28px 0 0}footer p{margin:3px 0}.footer-note{color:#ead9eb;font-size:.9rem}
+@media(max-width:600px){.site-header{padding:30px 14px 26px;border-radius:0 0 24px 24px}.student-info{display:block;width:fit-content;max-width:100%}.student-info p{margin:4px 0}main{width:94%;margin-top:18px}.welcome-panel,.content-card{border-radius:17px}nav a{padding:6px 12px;font-size:.92rem}button{width:100%}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-content">
+<p class="eyebrow">بحث في أساسيات وتقنيات الويب</p>
+<h1>JavaScript والتفاعل</h1>
+<p class="subtitle">كيف تتحول صفحات الويب من نصوص ثابتة إلى صفحات تفاعلية؟</p>
+<div class="student-info"><p><strong>إعداد الطالبة:</strong> حنين محمد عبد الحليم</p><p><strong>الرقم الجامعي:</strong> 2503679</p></div>
+<nav aria-label="روابط أقسام الصفحة"><a href="#intro">المقدمة</a><a href="#topic">عرض الموضوع</a><a href="#references">المراجع</a></nav>
+</div></header>
+<main>
+<section class="welcome-panel" aria-label="التفاعل مع الصفحة">
+<h2>أهلًا بك في البحث</h2><p>تعرف على دور JavaScript في جعل صفحات الويب أكثر تفاعلًا.</p>
+<div class="illustration"><svg viewBox="0 0 520 245" role="img" aria-label="رسم توضيحي لنافذة متصفح وتقنيات الويب">
+<rect x="35" y="25" width="450" height="195" rx="18" fill="#fff" stroke="#d9a9c7" stroke-width="4"/><path d="M35 65H485" stroke="#d9a9c7" stroke-width="4"/>
+<circle cx="62" cy="46" r="7" fill="#d65a83"/><circle cx="86" cy="46" r="7" fill="#e9a0bc"/><circle cx="110" cy="46" r="7" fill="#8a5b9c"/>
+<rect x="65" y="91" width="160" height="100" rx="12" fill="#f9e5ef"/><rect x="88" y="111" width="114" height="12" rx="6" fill="#bd347d"/><rect x="88" y="135" width="90" height="8" rx="4" fill="#c69bbd"/><rect x="88" y="153" width="102" height="8" rx="4" fill="#c69bbd"/>
+<rect x="260" y="91" width="190" height="100" rx="12" fill="#f1e8f5"/><text x="355" y="128" text-anchor="middle" font-size="24" font-weight="bold" fill="#633b78">HTML</text><text x="355" y="158" text-anchor="middle" font-size="19" font-weight="bold" fill="#bd347d">CSS + JS</text></svg></div>
+<div class="button-group"><button type="button" id="welcomeButton">اضغط للترحيب</button><button type="button" id="themeButton" class="secondary-button">تغيير لون الخلفية</button></div>
+<p id="welcomeMessage" class="welcome-message" aria-live="polite"></p>
+</section>
+<section id="intro" class="content-card"><h2>المقدمة</h2>
+<p>أصبحت صفحات الويب جزءًا أساسيًا من حياتنا اليومية؛ فنحن نستخدمها للبحث والتعلم والتواصل والتسوق وإنجاز الخدمات. ولم تعد صفحات الويب تقتصر على عرض النصوص والصور فقط، بل أصبح من المهم أن تستجيب لتصرفات المستخدم. وتُعد لغة <strong>JavaScript</strong> من أهم التقنيات التي تساعد على إضافة الحركة والتفاعل إلى صفحات الويب، مما يجعل استخدامها أسهل وأكثر فاعلية.</p></section>
+<section id="topic" class="content-card"><h2>عرض الموضوع</h2>
+<h3>أولًا: ما هي JavaScript؟</h3>
+<p>JavaScript هي لغة برمجة تُستخدم لإضافة التفاعل إلى صفحات الويب. فعلى سبيل المثال، يمكن استخدامها لإظهار رسالة عند الضغط على زر، أو التحقق من البيانات التي يكتبها المستخدم في نموذج، أو تحديث جزء من الصفحة دون الحاجة إلى إعادة تحميلها بالكامل.</p>
+<h3>ثانيًا: العلاقة بين HTML وCSS وJavaScript</h3>
+<p>تعمل هذه التقنيات معًا لبناء صفحات الويب. تحدد <strong>HTML</strong> هيكل الصفحة وعناصرها مثل العناوين والفقرات والصور، بينما تتحكم <strong>CSS</strong> في الألوان والخطوط والتنسيق، أما <strong>JavaScript</strong> فتضيف السلوك والتفاعل.</p>
+<div class="table-wrapper"><table><thead><tr><th>اللغة</th><th>وظيفتها</th><th>مثال على الاستخدام</th></tr></thead><tbody>
+<tr><td>HTML</td><td>بناء هيكل الصفحة</td><td>إضافة عنوان أو صورة</td></tr><tr><td>CSS</td><td>تنسيق وتصميم الصفحة</td><td>تغيير الألوان والخطوط</td></tr><tr><td>JavaScript</td><td>إضافة التفاعل</td><td>الاستجابة للنقرات والتحقق من البيانات</td></tr>
+</tbody></table></div>
+<h3>ثالثًا: أهم استخدامات JavaScript</h3><p>تُستخدم JavaScript في إنشاء القوائم التفاعلية، والتحقق من صحة المدخلات، وعرض الرسائل والتنبيهات، وتحديث المحتوى، وتشغيل بعض الألعاب والتطبيقات التي تعمل من خلال المتصفح.</p>
+<h3>رابعًا: مميزات JavaScript</h3><ul><li>تساعد على جعل صفحات الويب أكثر تفاعلية.</li><li>تعمل في معظم متصفحات الإنترنت الحديثة.</li><li>تتكامل بسهولة مع HTML وCSS.</li><li>تُستخدم في تطوير أنواع متعددة من تطبيقات الويب.</li></ul>
+<h3>خامسًا: اعتبارات مهمة عند استخدامها</h3><p>ينبغي كتابة الشيفرات بعناية واختبارها، وعدم الاعتماد على JavaScript وحدها للتحقق من البيانات أو حماية المعلومات؛ فمن المهم الاهتمام بأمان الموقع وسهولة استخدامه وإمكانية الوصول إلى محتواه.</p>
+</section>
+<section id="references" class="content-card"><h2>المراجع</h2><ul class="references-list">
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">MDN Web Docs – JavaScript</a></li>
+<li><a href="https://www.w3schools.com/js/" target="_blank" rel="noopener noreferrer">W3Schools – JavaScript Tutorial</a></li>
+<li><a href="https://javascript.info/" target="_blank" rel="noopener noreferrer">The Modern JavaScript Tutorial</a></li>
+</ul></section>
+</main>
+<footer><p>إعداد الطالبة: حنين محمد عبد الحليم | الرقم الجامعي: 2503679</p><p class="footer-note">تم إنشاء هذه الصفحة باستخدام HTML وCSS وJavaScript.</p></footer>
+<script>
+const welcomeButton=document.getElementById("welcomeButton");
+const themeButton=document.getElementById("themeButton");
+const welcomeMessage=document.getElementById("welcomeMessage");
+welcomeButton.addEventListener("click",function(){welcomeMessage.textContent="أهلًا بك! نتمنى لك قراءة ممتعة ومفيدة.";});
+let alternateTheme=false;
+themeButton.addEventListener("click",function(){
+alternateTheme=!alternateTheme;
+document.body.style.background=alternateTheme?"linear-gradient(180deg,#f4eafa 0%,#fbe8f1 100%)":"linear-gradient(180deg,#fff8fb 0%,#fdf2f7 55%,#fffafa 100%)";
+themeButton.textContent=alternateTheme?"إرجاع لون الخلفية":"تغيير لون الخلفية";
+});
+</script>
+</body>
+</html>
